@@ -1,0 +1,27 @@
+{
+    "AMITY-2026": {
+        "university_id": "amity",
+        "display_name": "Amity University",
+        "brochure_name": "AMITY-2026"
+    },
+    "BITSAT-2026_brochure": {
+        "university_id": "bits",
+        "display_name": "BITS Pilani",
+        "brochure_name": "BITSAT-2026 Brochure"
+    },
+    "Manipal-2026": {
+        "university_id": "manipal",
+        "display_name": "Manipal University",
+        "brochure_name": "Manipal 2026"
+    },
+    "MIT_BROCHURE_anna_uni": {
+        "university_id": "mit_anna",
+        "display_name": "Madras Institute of Technology, Anna University",
+        "brochure_name": "MIT Anna University Brochure"
+    },
+    "SRM-2026": {
+        "university_id": "srm",
+        "display_name": "SRM University",
+        "brochure_name": "SRM 2026"
+    }
+}

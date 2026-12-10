@@ -1,0 +1,7 @@
+﻿
+# Core application
+streamlit
+streamlit-calendar
+
+# PDF processing pipeline
+PyMuPDF

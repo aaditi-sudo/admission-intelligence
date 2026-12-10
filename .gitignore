@@ -1,0 +1,48 @@
+﻿# Python environments
+/venv/
+/.venv/
+/Include/
+/Lib/
+/Scripts/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Generated project data (retain university metadata)
+/data/*
+!/data/university_metadata.json
+
+# Large V4 intermediate layout and geometry outputs
+/evaluation/patent_prototype/v4/data/layout_pages/
+/evaluation/patent_prototype/v4/outputs/v41_geometry/
+
+# Temporary debugging files
+*.log
+/debug_7250.txt
+/error.txt
+/v41_test.txt
+/_step_*.py
+/research/_step_*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+# Local environment support directories
+/etc/
+/share/
+
+# Generated V4 row reconstruction outputs
+/evaluation/patent_prototype/v4/outputs/v41_rows/
+# Local virtual environment metadata
+/pyvenv.cfg
